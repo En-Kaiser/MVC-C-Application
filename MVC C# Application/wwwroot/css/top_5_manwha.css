@@ -1,0 +1,188 @@
+
+body {
+    background-color: #000;
+    color: #e8e8e8;
+}
+
+.intro-section {
+    max-width: 720px;
+    margin: 2.5rem auto 0;
+    padding: 1.5rem;
+    background-color: #111;
+    border-radius: 8px;
+    border: 1px solid #2a2a2a;
+}
+
+.intro-section h1 {
+    font-size: 2rem;
+    font-weight: 700;
+    margin-bottom: 0.25rem;
+    color: #f0f0f0;
+}
+
+.byline {
+    color: #777;
+    font-style: italic;
+    margin-bottom: 1rem;
+    font-size: 0.75rem;
+}
+
+.intro-body p {
+    line-height: 1.75;
+    margin-bottom: 1rem;
+    color: #bbb;
+}
+
+.section-divider {
+    max-width: 720px;
+    margin: 2rem auto;
+    border: none;
+    border-top: 1px solid #2a2a2a;
+}
+
+.manwha-list {
+    max-width: 720px;
+    margin: 0 auto 3rem;
+    padding: 0 1rem;
+}
+
+.manwha-entry {
+    display: grid;
+    grid-template-columns: 2.5rem 160px 1fr;
+    gap: 1.25rem;
+    align-items: start;
+    margin-bottom: 1.5rem;
+    padding: 1.25rem;
+    border-radius: 8px;
+    border-left: 4px solid transparent;  
+    background-color: #141414;
+    border: 1px solid #2a2a2a;
+}
+
+.manwha-entry:last-child {
+    margin-bottom: 0;
+}
+
+.manwha-rank {
+    font-size: 2rem;
+    font-weight: 700;
+    text-align: center;
+    padding-top: 0.25rem;
+    line-height: 1;
+    opacity: 0.45;         
+}
+
+.manwha-cover {
+    width: 160px;
+    height: 230px;
+    object-fit: cover;
+    display: block;
+    border-radius: 4px;
+    border: 1px solid #333;
+}
+
+.manwha-details h2 {
+    font-size: 1.2rem;
+    font-weight: 700;
+    margin-bottom: 0.2rem;
+   
+}
+
+.manwha-genre {
+    font-size: 0.8rem;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    margin-bottom: 0.75rem;
+    opacity: 0.65;
+}
+
+.manwha-details p:not(.manwha-genre) {
+    line-height: 1.7;
+    font-size: 0.95rem;
+    color: #c0c0c0;
+    text-align:justify;
+}
+
+/* Solo Leveling */
+.solo-leveling {
+    background-color: #0e0a1a;
+    border-color: #7c3aed;
+}
+.solo-leveling .manwha-rank {
+    color: #7c3aed;
+}
+.solo-leveling .manwha-details h2 {
+    color: #a78bfa;
+}
+.solo-leveling .manwha-genre {
+    color: #c4b5fd;
+}
+
+/* The World After the Fall */
+.world_fall {
+    background-color: #150305;
+    border-color: #be123c;
+}
+
+.world_fall .manwha-rank {
+    color: #be123c;
+}
+
+.world_fall .manwha-details h2 {
+    color: #f43f5e;
+}
+
+.world_fall .manwha-genre {
+    color: #fda4af;
+}
+
+/* Omniscient Reader */
+.omniscient-reader {
+    background-color: #150305;
+    border-color: #a16207;
+}
+.omniscient-reader .manwha-rank {
+    color: #a16207;
+    opacity: 0.8;
+}
+.omniscient-reader .manwha-details h2 {
+    color: #ca8a04;
+}
+.omniscient-reader .manwha-genre {
+    color: #fde68a;
+    opacity: 1;
+}
+.omniscient-reader .manwha-details p:not(.manwha-genre) {
+    color: #c0c0c0;
+}
+
+/* Suicide Hunter */
+.suicide_hunter {
+    background-color: #0d0d0d;
+    border-color: #3d3d3d;
+}
+
+.suicide_hunter .manwha-rank {
+    color: #6b6b6b;
+}
+.suicide_hunter .manwha-details h2 {
+    color: #a0a0a0;
+}
+.suicide_hunter .manwha-genre {
+    color: #787878;
+}
+
+/* Pick Me Up */
+.pick_me_up {
+    background-color: #160800;
+    border-color: #ea580c;
+}
+.pick_me_up .manwha-rank {
+    color: #ea580c;
+}
+.pick_me_up .manwha-details h2 {
+    color: #fb923c;
+}
+.pick_me_up .manwha-genre {
+    color: #fed7aa;
+}
